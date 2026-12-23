@@ -1,0 +1,354 @@
+{"id": "C-0001", "rung": "bug", "reason": "Excel’s BOM makes the importer miss the email header, requiring a code fix."}
+{"id": "C-0002", "rung": "bug", "reason": "The dashboard counts replies instead of distinct leads, requiring an analytics fix."}
+{"id": "C-0003", "rung": "bug", "reason": "The importer fails to strip Excel’s BOM from the CSV header."}
+{"id": "C-0004", "rung": "bug", "reason": "Queued emails continue sending after pause because the queue is not cancelled."}
+{"id": "C-0005", "rung": "bug", "reason": "Mailbox reconnect breaks inbox deduplication and inflates unread counts."}
+{"id": "C-0006", "rung": "bug", "reason": "Resolving this requires a code fix."}
+{"id": "C-0006", "rung": "bug", "reason": "Resolving this requires a code fix."}
+{"id": "C-0007", "rung": "bug", "reason": "Resolving this requires a code fix."}
+{"id": "C-0007", "rung": "bug", "reason": "Resolving this requires a code fix."}
+{"id": "C-0008", "rung": "bug", "reason": "Invoice links resolve to an outdated company record, causing 404s and stale names."}
+{"id": "C-0009", "rung": "bug", "reason": "Resolving this requires a code fix."}
+{"id": "C-0009", "rung": "bug", "reason": "Resolving this requires a code fix."}
+{"id": "C-0010", "rung": "bug", "reason": "The working-hours picker saves half-hour-offset timezones incorrectly."}
+{"id": "C-0011", "rung": "bug", "reason": "Webhook payloads omit lead emails and duplicate campaign-ended events."}
+{"id": "C-0012", "rung": "bug", "reason": "The unsubscribe URL returns 404 due to a defect on custom tracking domains."}
+{"id": "C-0013", "rung": "bug", "reason": "Reply rate is inflated because analytics counts reply messages instead of leads."}
+{"id": "C-0014", "rung": "bug", "reason": "The CSV importer fails to recognize the email header, caused by Excel’s BOM."}
+{"id": "C-0015", "rung": "bug", "reason": "The importer does not strip Excel’s BOM from the first CSV header."}
+{"id": "C-0016", "rung": "bug", "reason": "A retry after temporary SMTP failure charges the same email twice."}
+{"id": "C-0017", "rung": "kb", "reason": "Documentation explains campaign timezone behavior and the regional-campaign workaround."}
+{"id": "C-0018", "rung": "kb", "reason": "Current integration options and Salesforce workarounds are answerable from support guidance."}
+{"id": "C-0019", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0019", "rung": "account", "reason": "Resolving this requires checking the customer account or logs."}
+{"id": "C-0020", "rung": "kb", "reason": "Support guidance explains that working hours use campaign timezone and gives a workaround."}
+{"id": "C-0021", "rung": "kb", "reason": "The supported LinkedIn steps and InMail limitation are documented product behavior."}
+{"id": "C-0022", "rung": "kb", "reason": "The InMail limitation and available invite/message steps are product guidance."}
+{"id": "C-0023", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0023", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0024", "rung": "kb", "reason": "Available Salesforce integration alternatives are documented support guidance."}
+{"id": "C-0025", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0025", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0026", "rung": "kb", "reason": "The documented onboarding steps explain how to launch a first campaign."}
+{"id": "C-0027", "rung": "kb", "reason": "Plan prices and feature differences are covered by pricing documentation."}
+{"id": "C-0028", "rung": "kb", "reason": "The Getting Started guide gives the setup order for a first campaign."}
+{"id": "C-0029", "rung": "kb", "reason": "The Getting Started guide answers the first-campaign setup question."}
+{"id": "C-0030", "rung": "kb", "reason": "The documented setup sequence explains how to start a campaign."}
+{"id": "C-0031", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0031", "rung": "account", "reason": "Resolving this requires checking the customer account or logs."}
+{"id": "C-0032", "rung": "kb", "reason": "Deliverability guidance covers tracking, warm-up volume, and authentication records."}
+{"id": "C-0033", "rung": "kb", "reason": "CSV UTF-8 encoding and required columns are documented import guidance."}
+{"id": "C-0034", "rung": "kb", "reason": "Credit rollover and top-up policy are covered by the billing guidance."}
+{"id": "C-0035", "rung": "kb", "reason": "Docs explain calendar-day delays and the next working-hours window."}
+{"id": "C-0036", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0036", "rung": "account", "reason": "Resolving this requires checking the customer account or logs."}
+{"id": "C-0037", "rung": "account", "reason": "Resolving this requires checking the customer account or logs."}
+{"id": "C-0037", "rung": "account", "reason": "Resolving this requires checking the customer account or logs."}
+{"id": "C-0038", "rung": "kb", "reason": "Plan eligibility and the Zapier workaround for HubSpot sync are documented."}
+{"id": "C-0039", "rung": "ops", "reason": "A person must decide or apply the requested discount/coupon exception."}
+{"id": "C-0040", "rung": "account", "reason": "Identifying the exact skipped import rows requires inspecting the import summary."}
+{"id": "C-0041", "rung": "kb", "reason": "SMTP authentication remedies are documented for OAuth and app-password setups."}
+{"id": "C-0042", "rung": "kb", "reason": "LinkedIn invite caps and rate limits are documented product constraints."}
+{"id": "C-0043", "rung": "kb", "reason": "Sequence behavior after a lead reply is documented product guidance."}
+{"id": "C-0044", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0044", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0045", "rung": "kb", "reason": "Pricing and plan comparisons are covered by pricing documentation."}
+{"id": "C-0046", "rung": "kb", "reason": "Deliverability troubleshooting is answered by standard guidance on tracking and warm-up."}
+{"id": "C-0047", "rung": "ops", "reason": "Moving an existing workspace under an Agency subscription requires an operations action."}
+{"id": "C-0048", "rung": "kb", "reason": "Webhook setup and supported events are documented guidance."}
+{"id": "C-0049", "rung": "ops", "reason": "Resolving this requires a person to take an action."}
+{"id": "C-0049", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0050", "rung": "kb", "reason": "Starter seat limits and upgrade options are covered by plan documentation."}
+{"id": "C-0051", "rung": "ops", "reason": "Ownership transfer requires operations."}
+{"id": "C-0052", "rung": "ops", "reason": "Ownership transfer requires verification and operations."}
+{"id": "C-0053", "rung": "kb", "reason": "Deliverability guidance covers warm-up and authentication."}
+{"id": "C-0054", "rung": "account", "reason": "Resolving this requires checking the customer account or logs."}
+{"id": "C-0054", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0055", "rung": "kb", "reason": "Working-hours timezone behavior is documented."}
+{"id": "C-0056", "rung": "kb", "reason": "LinkedIn invite caps are documented."}
+{"id": "C-0057", "rung": "kb", "reason": "Deliverability troubleshooting is documented."}
+{"id": "C-0058", "rung": "ops", "reason": "Adding paid seats requires a billing action."}
+{"id": "C-0059", "rung": "account", "reason": "The stalled campaign requires checking settings/logs."}
+{"id": "C-0060", "rung": "kb", "reason": "Export locations are documented."}
+{"id": "C-0061", "rung": "ops", "reason": "Resolving this requires a person to take an action."}
+{"id": "C-0061", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0062", "rung": "kb", "reason": "Mailbox authentication setup is documented."}
+{"id": "C-0063", "rung": "kb", "reason": "Live campaign editing behavior is documented."}
+{"id": "C-0064", "rung": "ops", "reason": "Trial extension requires operations."}
+{"id": "C-0065", "rung": "kb", "reason": "Inbox and sync behavior are documented."}
+{"id": "C-0066", "rung": "kb", "reason": "Trial and payment requirements are documented."}
+{"id": "C-0067", "rung": "kb", "reason": "Per-sender limits are documented."}
+{"id": "C-0068", "rung": "kb", "reason": "Import limits are documented."}
+{"id": "C-0069", "rung": "kb", "reason": "Trial and payment requirements are documented."}
+{"id": "C-0070", "rung": "kb", "reason": "Bounce pause threshold and recovery guidance are documented."}
+{"id": "C-0071", "rung": "ops", "reason": "Adding paid seats requires an operations action."}
+{"id": "C-0072", "rung": "account", "reason": "Resolving this requires checking the customer account or logs."}
+{"id": "C-0072", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0073", "rung": "account", "reason": "Subscription cause requires billing log inspection."}
+{"id": "C-0074", "rung": "kb", "reason": "HubSpot plan availability is documented guidance."}
+{"id": "C-0075", "rung": "ops", "reason": "Refund eligibility requires a billing decision."}
+{"id": "C-0076", "rung": "kb", "reason": "Campaign timezone guidance is documented."}
+{"id": "C-0077", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0077", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0077", "rung": "account", "reason": "Resolving this requires checking the customer account or logs."}
+{"id": "C-0078", "rung": "kb", "reason": "Plan seat limits and upgrade guidance are documented."}
+{"id": "C-0079", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0079", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0080", "rung": "kb", "reason": "Cancellation and export steps are documented."}
+{"id": "C-0081", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0081", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0082", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0082", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0083", "rung": "kb", "reason": "Plan prices and limits are documented."}
+{"id": "C-0084", "rung": "ops", "reason": "Re-running the charge requires billing action."}
+{"id": "C-0085", "rung": "account", "reason": "Resolving this requires checking the customer account or logs."}
+{"id": "C-0085", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0086", "rung": "ops", "reason": "Resolving this requires a person to take an action."}
+{"id": "C-0086", "rung": "account", "reason": "Resolving this requires checking the customer account or logs."}
+{"id": "C-0087", "rung": "kb", "reason": "Sequence behavior after replies is documented."}
+{"id": "C-0088", "rung": "ops", "reason": "2FA recovery requires human verification and reset."}
+{"id": "C-0089", "rung": "kb", "reason": "Credit costs are documented."}
+{"id": "C-0090", "rung": "account", "reason": "Failed charge and subscription state need account inspection."}
+{"id": "C-0091", "rung": "account", "reason": "Send-count diagnosis requires checking saved settings."}
+{"id": "C-0092", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0092", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0093", "rung": "kb", "reason": "Inbox filters and sync behavior are documented."}
+{"id": "C-0094", "rung": "kb", "reason": "Starter seat limits and upgrade options are documented."}
+{"id": "C-0095", "rung": "account", "reason": "Resolving this requires checking the customer account or logs."}
+{"id": "C-0095", "rung": "ops", "reason": "Resolving this requires a person to take an action."}
+{"id": "C-0096", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0096", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0097", "rung": "ops", "reason": "Workspace deletion requires a human action."}
+{"id": "C-0098", "rung": "account", "reason": "Missing replies require checking mailbox sync state."}
+{"id": "C-0099", "rung": "account", "reason": "Resolving this requires checking the customer account or logs."}
+{"id": "C-0099", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0100", "rung": "account", "reason": "Subscription state requires billing inspection."}
+{"id": "C-0101", "rung": "kb", "reason": "Per-sender limit behavior is documented."}
+{"id": "C-0102", "rung": "ops", "reason": "Refund eligibility requires a human billing action."}
+{"id": "C-0103", "rung": "ops", "reason": "Resolving this requires a person to take an action."}
+{"id": "C-0103", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0104", "rung": "kb", "reason": "Webhook setup guidance answers the question."}
+{"id": "C-0105", "rung": "kb", "reason": "VAT display timing and invoice locations are documented."}
+{"id": "C-0106", "rung": "kb", "reason": "Working-hours timezone behavior is documented."}
+{"id": "C-0107", "rung": "account", "reason": "Stalled campaign cause requires checking logs."}
+{"id": "C-0108", "rung": "ops", "reason": "2FA recovery needs human identity verification."}
+{"id": "C-0109", "rung": "account", "reason": "Balance change requires workspace ledger inspection."}
+{"id": "C-0110", "rung": "account", "reason": "Sender rate-limit state is found in logs."}
+{"id": "C-0111", "rung": "kb", "reason": "Sender setup and pop-up guidance are documented."}
+{"id": "C-0112", "rung": "account", "reason": "Missed step requires checking campaign settings/logs."}
+{"id": "C-0113", "rung": "account", "reason": "Sender health state requires log inspection."}
+{"id": "C-0114", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0114", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0115", "rung": "account", "reason": "Stalled sending requires sender and worker log inspection."}
+{"id": "C-0116", "rung": "ops", "reason": "Moving workspace billing requires a human action."}
+{"id": "C-0117", "rung": "account", "reason": "Vague sending failure needs campaign and sender investigation."}
+{"id": "C-0118", "rung": "kb", "reason": "Webhook setup and supported events are documented."}
+{"id": "C-0119", "rung": "kb", "reason": "OAuth and app-password guidance is documented."}
+{"id": "C-0120", "rung": "kb", "reason": "LinkedIn invitation caps are documented."}
+{"id": "C-0121", "rung": "ops", "reason": "2FA reset requires identity verification and human action."}
+{"id": "C-0122", "rung": "ops", "reason": "Refund request requires human eligibility decision."}
+{"id": "C-0123", "rung": "account", "reason": "Stalled campaign requires sender and worker log inspection."}
+{"id": "C-0124", "rung": "ops", "reason": "Courtesy credits require human approval and account action."}
+{"id": "C-0125", "rung": "ops", "reason": "Duplicate charge reversal requires a billing action."}
+{"id": "C-0126", "rung": "ops", "reason": "Trial extension requires operations."}
+{"id": "C-0127", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0127", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0128", "rung": "account", "reason": "Resolving this requires checking the customer account or logs."}
+{"id": "C-0128", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0129", "rung": "account", "reason": "Sender health and pause cause require log inspection."}
+{"id": "C-0130", "rung": "account", "reason": "Resolving this requires checking the customer account or logs."}
+{"id": "C-0130", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0131", "rung": "ops", "reason": "Refund approval and processing require billing action."}
+{"id": "C-0132", "rung": "account", "reason": "Missing replies require mailbox sync inspection."}
+{"id": "C-0133", "rung": "account", "reason": "Actual step delay requires campaign settings/logs."}
+{"id": "C-0134", "rung": "account", "reason": "Resolving this requires checking the customer account or logs."}
+{"id": "C-0134", "rung": "account", "reason": "Resolving this requires checking the customer account or logs."}
+{"id": "C-0135", "rung": "account", "reason": "Sender rate-limit state requires log inspection."}
+{"id": "C-0136", "rung": "account", "reason": "Skipped import rows require import summary inspection."}
+{"id": "C-0137", "rung": "account", "reason": "Sender rate-limit state requires log inspection."}
+{"id": "C-0138", "rung": "account", "reason": "Resolving this requires checking the customer account or logs."}
+{"id": "C-0138", "rung": "account", "reason": "Resolving this requires checking the customer account or logs."}
+{"id": "C-0139", "rung": "kb", "reason": "OAuth and app-password setup guidance is documented."}
+{"id": "C-0140", "rung": "account", "reason": "Resolving this requires checking the customer account or logs."}
+{"id": "C-0140", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0141", "rung": "kb", "reason": "Bounce pause threshold and recovery steps are documented."}
+{"id": "C-0142", "rung": "kb", "reason": "Import size limits are documented."}
+{"id": "C-0143", "rung": "ops", "reason": "Refund approval and processing require human billing action."}
+{"id": "C-0144", "rung": "kb", "reason": "Plan limits, pricing, and upgrade guidance are documented."}
+{"id": "C-0145", "rung": "ops", "reason": "Refund eligibility and reversal require operations."}
+{"id": "C-0146", "rung": "ops", "reason": "Workspace merge requires a human data move."}
+{"id": "C-0147", "rung": "kb", "reason": "LinkedIn invite caps and scaling options are documented."}
+{"id": "C-0148", "rung": "kb", "reason": "CSV encoding and required columns are documented."}
+{"id": "C-0149", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0149", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0150", "rung": "kb", "reason": "Export locations are documented."}
+{"id": "C-0151", "rung": "ops", "reason": "Discounts need a human pricing decision."}
+{"id": "C-0152", "rung": "ops", "reason": "Refund exception requires human billing decision."}
+{"id": "C-0153", "rung": "ops", "reason": "Trial extension requires operations."}
+{"id": "C-0154", "rung": "ops", "reason": "Downgrade requires a human plan change."}
+{"id": "C-0155", "rung": "kb", "reason": "Deliverability guidance covers authentication and warm-up."}
+{"id": "C-0156", "rung": "account", "reason": "Campaign cause requires timezone/config inspection."}
+{"id": "C-0157", "rung": "kb", "reason": "HubSpot plan eligibility is documented."}
+{"id": "C-0158", "rung": "account", "reason": "Skipped rows require import summary inspection."}
+{"id": "C-0159", "rung": "account", "reason": "Empty import requires API log inspection."}
+{"id": "C-0160", "rung": "kb", "reason": "Credit costs are documented."}
+{"id": "C-0161", "rung": "ops", "reason": "Downgrade scheduling requires a plan change."}
+{"id": "C-0162", "rung": "kb", "reason": "Per-sender limit behavior is documented."}
+{"id": "C-0163", "rung": "ops", "reason": "Discount requires a human pricing decision."}
+{"id": "C-0164", "rung": "ops", "reason": "Charge rerun requires a billing action."}
+{"id": "C-0165", "rung": "ops", "reason": "Trial extension requires operations."}
+{"id": "C-0166", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0166", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0167", "rung": "ops", "reason": "Annual billing requires a human plan change."}
+{"id": "C-0168", "rung": "kb", "reason": "Delay and working-hours rules are documented."}
+{"id": "C-0169", "rung": "bug", "reason": "SMTP retries double-charge credits, requiring a code fix."}
+{"id": "C-0170", "rung": "bug", "reason": "The working-hours picker saves half-hour-offset timezones incorrectly."}
+{"id": "C-0171", "rung": "ops", "reason": "Trial extension requires operations."}
+{"id": "C-0172", "rung": "account", "reason": "No-send cause requires checking campaign configuration."}
+{"id": "C-0173", "rung": "account", "reason": "Credit drop requires billing log inspection."}
+{"id": "C-0174", "rung": "ops", "reason": "Correcting the plan price and refund requires billing action."}
+{"id": "C-0175", "rung": "ops", "reason": "Ownership transfer requires verification and human action."}
+{"id": "C-0176", "rung": "kb", "reason": "Credit rollover terms are documented."}
+{"id": "C-0177", "rung": "kb", "reason": "Salesforce integration alternatives are documented."}
+{"id": "C-0178", "rung": "account", "reason": "Missing replies require mailbox sync inspection."}
+{"id": "C-0179", "rung": "kb", "reason": "Plan pricing and feature differences are documented."}
+{"id": "C-0180", "rung": "account", "reason": "Resolving this requires checking the customer account or logs."}
+{"id": "C-0180", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0181", "rung": "account", "reason": "Credit drop requires billing log inspection."}
+{"id": "C-0182", "rung": "ops", "reason": "Past invoice reissue requires operations."}
+{"id": "C-0183", "rung": "ops", "reason": "Downgrade scheduling requires operations."}
+{"id": "C-0184", "rung": "ops", "reason": "Annual billing requires a human plan change."}
+{"id": "C-0185", "rung": "ops", "reason": "Courtesy credits require human approval."}
+{"id": "C-0186", "rung": "bug", "reason": "Queued emails continue after pause, requiring a code fix."}
+{"id": "C-0187", "rung": "ops", "reason": "Resolving this requires a person to take an action."}
+{"id": "C-0187", "rung": "account", "reason": "Resolving this requires checking the customer account or logs."}
+{"id": "C-0188", "rung": "account", "reason": "Resolving this requires checking the customer account or logs."}
+{"id": "C-0188", "rung": "ops", "reason": "Resolving this requires a person to take an action."}
+{"id": "C-0189", "rung": "ops", "reason": "Correcting the plan charge and refund requires billing action."}
+{"id": "C-0190", "rung": "ops", "reason": "Reissuing past invoices requires operations."}
+{"id": "C-0191", "rung": "account", "reason": "Resolving this requires checking the customer account or logs."}
+{"id": "C-0191", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0192", "rung": "kb", "reason": "Credit rollover policy is documented."}
+{"id": "C-0193", "rung": "ops", "reason": "Refund eligibility and billing action require operations."}
+{"id": "C-0194", "rung": "bug", "reason": "Mailbox reconnect causes Inbox duplicates due to a code defect."}
+{"id": "C-0195", "rung": "kb", "reason": "LinkedIn reauthentication steps are documented."}
+{"id": "C-0196", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0196", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0197", "rung": "bug", "reason": "Analytics miscounts replying leads, requiring a code fix."}
+{"id": "C-0198", "rung": "ops", "reason": "Refund approval and processing require billing action."}
+{"id": "C-0199", "rung": "ops", "reason": "Trial extension requires operations."}
+{"id": "C-0200", "rung": "ops", "reason": "Charge rerun requires human billing action."}
+{"id": "C-0201", "rung": "ops", "reason": "Annual billing switch requires a human plan action."}
+{"id": "C-0202", "rung": "bug", "reason": "Custom tracking domain breaks unsubscribe links, requiring a code fix."}
+{"id": "C-0203", "rung": "kb", "reason": "Import limits are documented."}
+{"id": "C-0204", "rung": "ops", "reason": "Charge rerun to reactivate account requires billing action."}
+{"id": "C-0205", "rung": "account", "reason": "Subscription state requires billing log inspection."}
+{"id": "C-0206", "rung": "kb", "reason": "Cancellation and data export steps are documented."}
+{"id": "C-0207", "rung": "ops", "reason": "Duplicate charge refund requires billing action."}
+{"id": "C-0208", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0208", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0209", "rung": "account", "reason": "Campaign pause cause requires billing log inspection."}
+{"id": "C-0210", "rung": "ops", "reason": "Reissuing an invoice requires an operations action."}
+{"id": "C-0211", "rung": "kb", "reason": "LinkedIn session expiry and reconnect steps are documented."}
+{"id": "C-0212", "rung": "ops", "reason": "A person must send the requested DPA."}
+{"id": "C-0213", "rung": "kb", "reason": "Salesforce integration alternatives are documented."}
+{"id": "C-0214", "rung": "ops", "reason": "Resolving this requires a person to take an action."}
+{"id": "C-0214", "rung": "ops", "reason": "Resolving this requires a person to take an action."}
+{"id": "C-0215", "rung": "ops", "reason": "Refund eligibility requires human billing decision."}
+{"id": "C-0216", "rung": "bug", "reason": "Invoice PDF links fail due to an application defect."}
+{"id": "C-0217", "rung": "ops", "reason": "Annual refund calculation and processing require operations."}
+{"id": "C-0218", "rung": "ops", "reason": "Courtesy credits require human decision and account action."}
+{"id": "C-0219", "rung": "account", "reason": "Stalled campaign requires sender log inspection."}
+{"id": "C-0220", "rung": "ops", "reason": "Downgrade requires a human plan change."}
+{"id": "C-0221", "rung": "account", "reason": "Sender health requires checking logs."}
+{"id": "C-0222", "rung": "ops", "reason": "Annual billing requires plan action after upgrade."}
+{"id": "C-0223", "rung": "ops", "reason": "Annual billing requires a human plan action."}
+{"id": "C-0224", "rung": "account", "reason": "Actual sequence delay requires campaign inspection."}
+{"id": "C-0225", "rung": "account", "reason": "Resolving this requires checking the customer account or logs."}
+{"id": "C-0225", "rung": "ops", "reason": "Resolving this requires a person to take an action."}
+{"id": "C-0226", "rung": "ops", "reason": "Cancellation and prorated refund require human billing action."}
+{"id": "C-0227", "rung": "account", "reason": "Frozen send count requires sender log inspection."}
+{"id": "C-0228", "rung": "ops", "reason": "Ownership transfer requires verification and human action."}
+{"id": "C-0229", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0229", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0230", "rung": "ops", "reason": "Refund request requires human billing decision."}
+{"id": "C-0231", "rung": "account", "reason": "Empty import requires API log inspection."}
+{"id": "C-0232", "rung": "ops", "reason": "Resolving this requires a person to take an action."}
+{"id": "C-0232", "rung": "ops", "reason": "Resolving this requires a person to take an action."}
+{"id": "C-0233", "rung": "ops", "reason": "Cancellation and refund eligibility require human billing action."}
+{"id": "C-0234", "rung": "kb", "reason": "LinkedIn reconnect and campaign resume steps are documented."}
+{"id": "C-0235", "rung": "ops", "reason": "Duplicate charge refund requires billing action."}
+{"id": "C-0236", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0236", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0237", "rung": "account", "reason": "No-send cause requires timezone and log inspection."}
+{"id": "C-0238", "rung": "account", "reason": "Sender health requires log inspection."}
+{"id": "C-0239", "rung": "account", "reason": "Missing replies require mailbox sync inspection."}
+{"id": "C-0240", "rung": "ops", "reason": "Plan upgrade and annual billing require human actions."}
+{"id": "C-0241", "rung": "kb", "reason": "Bounce-rate pause and recovery steps are documented."}
+{"id": "C-0242", "rung": "ops", "reason": "Past invoice reissue requires operations decision."}
+{"id": "C-0243", "rung": "ops", "reason": "Moving workspace billing requires human action."}
+{"id": "C-0244", "rung": "ops", "reason": "Deletion request requires ownership verification and human action."}
+{"id": "C-0245", "rung": "account", "reason": "Stopped LinkedIn sending requires sender log inspection."}
+{"id": "C-0246", "rung": "account", "reason": "Resolving this requires checking the customer account or logs."}
+{"id": "C-0246", "rung": "ops", "reason": "Resolving this requires a person to take an action."}
+{"id": "C-0247", "rung": "ops", "reason": "Refund request requires human billing decision."}
+{"id": "C-0248", "rung": "account", "reason": "Empty upload requires API log inspection; column question is documented."}
+{"id": "C-0249", "rung": "kb", "reason": "Sequence behavior after reply is documented."}
+{"id": "C-0250", "rung": "account", "reason": "Credit depletion requires billing log inspection."}
+{"id": "C-0251", "rung": "ops", "reason": "Resolving this requires a person to take an action."}
+{"id": "C-0251", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0253", "rung": "account", "reason": "Empty import requires API log inspection."}
+{"id": "C-0254", "rung": "account", "reason": "Explaining the campaign pause requires billing log inspection."}
+{"id": "C-0255", "rung": "ops", "reason": "Adding paid seats requires billing action."}
+{"id": "C-0256", "rung": "bug", "reason": "The working-hours picker saves half-hour timezones incorrectly."}
+{"id": "C-0257", "rung": "ops", "reason": "Deletion requires ownership verification and operations."}
+{"id": "C-0258", "rung": "ops", "reason": "Plan upgrade and billing-cycle change require plan actions."}
+{"id": "C-0259", "rung": "ops", "reason": "Resolving this requires a person to take an action."}
+{"id": "C-0259", "rung": "ops", "reason": "Resolving this requires a person to take an action."}
+{"id": "C-0260", "rung": "bug", "reason": "Mailbox reconnect causes Inbox duplicates due to a code defect."}
+{"id": "C-0261", "rung": "account", "reason": "Credit balance and campaign pause require billing log inspection."}
+{"id": "C-0262", "rung": "ops", "reason": "Refund exception requires human billing decision."}
+{"id": "C-0263", "rung": "ops", "reason": "Downgrade requires human plan change after limits are met."}
+{"id": "C-0264", "rung": "bug", "reason": "Invoice links fail after company details change, requiring a code fix."}
+{"id": "C-0265", "rung": "ops", "reason": "Resolving this requires a person to take an action."}
+{"id": "C-0265", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0267", "rung": "ops", "reason": "Trial extension requires operations; sender setup is documented."}
+{"id": "C-0268", "rung": "ops", "reason": "Adding paid seats requires a billing action."}
+{"id": "C-0269", "rung": "kb", "reason": "LinkedIn reauthentication steps are documented."}
+{"id": "C-0270", "rung": "bug", "reason": "Custom tracking domain defect makes unsubscribe links return 404."}
+{"id": "C-0271", "rung": "ops", "reason": "Trial extension requires an operations action."}
+{"id": "C-0272", "rung": "account", "reason": "Credit depletion requires billing log inspection."}
+{"id": "C-0273", "rung": "account", "reason": "Webhook failure requires customer-specific log inspection."}
+{"id": "C-0274", "rung": "kb", "reason": "CSV UTF-8 guidance answers the import question."}
+{"id": "C-0275", "rung": "ops", "reason": "Cancellation and refund require human billing actions."}
+{"id": "C-0276", "rung": "kb", "reason": "Credit top-up and campaign resume guidance are documented."}
+{"id": "C-0277", "rung": "bug", "reason": "Queued emails continue after pause, requiring a code fix."}
+{"id": "C-0278", "rung": "kb", "reason": "Supported LinkedIn sequence steps are documented."}
+{"id": "C-0279", "rung": "ops", "reason": "Duplicate charge reversal requires a billing action."}
+{"id": "C-0280", "rung": "ops", "reason": "Correcting the renewal price and refund requires billing action."}
+{"id": "C-0281", "rung": "account", "reason": "Sender health requires log inspection."}
+{"id": "C-0282", "rung": "ops", "reason": "Discount requests need a human pricing decision."}
+{"id": "C-0283", "rung": "bug", "reason": "Queued emails continue after pause; undoing sent mail is also requested."}
+{"id": "C-0284", "rung": "account", "reason": "Frozen send count requires campaign and sender investigation."}
+{"id": "C-0285", "rung": "ops", "reason": "2FA recovery requires identity verification and human reset."}
+{"id": "C-0286", "rung": "ops", "reason": "Resolving this requires a person to take an action."}
+{"id": "C-0286", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0288", "rung": "ops", "reason": "Courtesy credits require a human decision and account action."}
+{"id": "C-0289", "rung": "ops", "reason": "Moving a workspace under Agency billing requires human action."}
+{"id": "C-0290", "rung": "account", "reason": "Credit drop requires billing ledger inspection."}
+{"id": "C-0291", "rung": "kb", "reason": "Bounce pause thresholds and recovery steps are documented."}
+{"id": "C-0292", "rung": "ops", "reason": "Workspace merge requires an operations move and confirmation."}
+{"id": "C-0293", "rung": "account", "reason": "Resolving this requires checking the customer account or logs."}
+{"id": "C-0293", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0295", "rung": "kb", "reason": "Credit costs per activity are documented."}
+{"id": "C-0296", "rung": "kb", "reason": "Billing roles and cancellation steps are documented."}
+{"id": "C-0297", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0297", "rung": "ops", "reason": "Resolving this requires a person to take an action."}
+{"id": "C-0299", "rung": "account", "reason": "Zero daily limit is found by inspecting campaign settings/logs."}
+{"id": "C-0300", "rung": "kb", "reason": "Past cases or docs answer this problem."}
+{"id": "C-0300", "rung": "ops", "reason": "Resolving this requires a person to take an action."}
+{"id": "C-0301", "rung": "account", "reason": "Sender health requires log inspection."}
+{"id": "C-0302", "rung": "account", "reason": "Zero daily limit requires checking campaign settings and events."}
+{"id": "C-0303", "rung": "kb", "reason": "CSV encoding guidance explains the import issue."}
+{"id": "C-0304", "rung": "bug", "reason": "Mailbox reconnect causes duplicate Inbox rows due to a code defect."}
+{"id": "C-0305", "rung": "account", "reason": "Stopped campaign requires sender health log inspection."}
